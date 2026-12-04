@@ -6,7 +6,9 @@
 
 One number, one case. Bitcoin at **$51,400** at 21:00 WIB (14:00 UTC) on 5 December 2026.
 
-Six days pinned near $59,900 broke in one -12.2% flush to $52,048 (CoinGecko, 4 Dec 2026 ~10:07 WIB). Breakdown momentum plus a liquidation cascade carries one more leg to the $51,400 shelf. Wrong if dip-buyers reclaim $54,000 first.
+Target hour: 21:00 WIB (14:00 UTC), 5 December 2026 — one price, one case, no range.
+
+Six days pinned near $59,900 broke in one -12.0% flush to $52,209 (CoinGecko, 4 Dec 2026 ~10:20 WIB; 24h low $50,855). Breakdown momentum plus a liquidation cascade carries one more leg to the $51,400 shelf. Wrong if dip-buyers reclaim $54,000 first.
 
 ## Run
 
